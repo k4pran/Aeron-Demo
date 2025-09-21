@@ -1,0 +1,32 @@
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'io.ryanjames.MediaDriverService'
+    applicationDefaultJvmArgs = [
+            '--add-exports=java.base/jdk.internal.misc=ALL-UNNAMED',
+            '--add-opens=java.base/jdk.internal.misc=ALL-UNNAMED',
+            '--add-opens=java.base/java.util.zip=ALL-UNNAMED',
+            '--add-opens=java.base/sun.nio.ch=ALL-UNNAMED'
+    ]
+}
+
+group = 'io.ryanjames'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("io.aeron:aeron-driver:${aeronVersion}")
+    implementation("io.javalin:javalin-bundle:${javalinVersion}")
+    implementation("io.javalin.community.openapi:javalin-openapi-plugin:${javalinVersion}")
+    implementation("io.javalin.community.openapi:javalin-swagger-plugin:${javalinVersion}")
+    implementation("io.javalin.community.openapi:javalin-redoc-plugin:${javalinVersion}")
+    implementation("io.swagger.core.v3:swagger-annotations:${swaggerVersion}")
+    implementation("org.slf4j:slf4j-api:${slf4jVersion}")
+    runtimeOnly("ch.qos.logback:logback-classic:${logbackVersion}")
+    annotationProcessor("io.javalin.community.openapi:openapi-annotation-processor:${javalinVersion}")
+}
