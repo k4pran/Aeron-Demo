@@ -2,4 +2,5 @@ rootProject.name = 'AeronDemo'
 include 'order-entry-client'
 include 'order-gateway-server'
 include 'client-mediadriver'
-
+include 'archive'
+include 'archive-client'

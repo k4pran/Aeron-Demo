@@ -9,11 +9,17 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/archive" />
+            <option value="$PROJECT_DIR$/archive-client" />
             <option value="$PROJECT_DIR$/client-mediadriver" />
             <option value="$PROJECT_DIR$/order-entry-client" />
             <option value="$PROJECT_DIR$/order-gateway-server" />
           </set>
         </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/archive" />
+        <option name="gradleHome" value="" />
       </GradleProjectSettings>
     </option>
   </component>

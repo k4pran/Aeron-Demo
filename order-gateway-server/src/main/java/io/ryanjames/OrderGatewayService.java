@@ -94,8 +94,8 @@ public class OrderGatewayService {
             methods = HttpMethod.POST,
             summary = "Add an aeron subscriber",
             queryParams = {
-                    @OpenApiParam(name = "channel", required = true, description = "Aeron subscription channel"),
-                    @OpenApiParam(name = "streamId", required = true, description = "Aeron subscription streamId")
+                    @OpenApiParam(name = "channel", required = true, description = "Aeron subscription channel", example = "aeron:udp?endpoint=localhost:40000"),
+                    @OpenApiParam(name = "streamId", required = true, description = "Aeron subscription streamId", example = "10")
             },
             responses = @OpenApiResponse(status = "200", content = @OpenApiContent(from = String.class))
     )

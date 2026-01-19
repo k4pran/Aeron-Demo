@@ -65,7 +65,7 @@ public class MediaDriverService {
             methods = HttpMethod.POST,
             summary = "Start the Aeron MediaDriver",
             queryParams = {
-                    @OpenApiParam(name = "mediaDriverDir", required = true, description = "Aeron Media Driver directory path")
+                    @OpenApiParam(name = "mediaDriverDir", required = true, description = "Aeron Media Driver directory path", example = "../aeron")
             },
             responses = @OpenApiResponse(status = "200", content = @OpenApiContent(from = String.class))
     )

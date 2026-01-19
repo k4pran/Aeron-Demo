@@ -71,7 +71,7 @@ public class OrderEntryService {
             path = "/client/connect",
             methods = HttpMethod.POST,
             summary = "Start the Aeron Client",
-            queryParams = @OpenApiParam(name = "dir", required = true, description = "Aeron directory path"),
+            queryParams = @OpenApiParam(name = "dir", required = true, description = "Aeron directory path", example = "../aeron"),
             responses = @OpenApiResponse(status = "200", content = @OpenApiContent(from = String.class))
     )
     private static void connect(Context ctx) {
@@ -86,8 +86,8 @@ public class OrderEntryService {
             methods = HttpMethod.POST,
             summary = "Add a publication",
             queryParams = {
-                    @OpenApiParam(name = "channel", required = true, description = "Publication channel"),
-                    @OpenApiParam(name = "streamId", required = true, description = "Publication streamId")
+                    @OpenApiParam(name = "channel", required = true, description = "Publication channel", example = "aeron:udp?endpoint=localhost:40000"),
+                    @OpenApiParam(name = "streamId", required = true, description = "Publication streamId", example = "10")
             },
             responses = @OpenApiResponse(status = "200", content = @OpenApiContent(from = String.class))
     )
